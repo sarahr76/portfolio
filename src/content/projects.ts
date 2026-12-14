@@ -25,16 +25,6 @@ export const projects: readonly ProjectSummary[] = [
     imageAlt: 'A simplified illustration of three containers used across the admin console: a full-page stepper, a drawer and a modal. Not the real interface.',
   },
   {
-    slug: 'ai-construction-platform',
-    kicker: 'Professional work',
-    title: 'AI-first construction platform',
-    summary: 'Built from an empty canvas to a pilot. I set the direction, shaped the features from documents and CRM to Submittals and RFIs, and turned the plan into tickets.',
-    tags: ['Product & UX/UI design', 'AI-first product'],
-    group: 'selected',
-    imageSrc: '/construction/roles.webp',
-    imageAlt: 'A simplified diagram of the five kinds of work on the construction platform, from product direction and research to UX design, requirements and pilot support.',
-  },
-  {
     slug: 'foxed',
     kicker: 'Designed & built',
     title: 'Foxed',
@@ -44,6 +34,16 @@ export const projects: readonly ProjectSummary[] = [
     imageSrc: '/foxed/hero.webp',
     imageSrcMobile: '/foxed/hero-mobile.webp',
     imageAlt: 'Foxed, an iOS reading tracker: three phones showing a fic detail screen, the Home screen, and a yearly recap.',
+  },
+  {
+    slug: 'ai-construction-platform',
+    kicker: 'Professional work',
+    title: 'AI-first construction platform',
+    summary: 'Built from an empty canvas to a pilot. I set the direction, shaped the features from documents and CRM to Submittals and RFIs, and turned the plan into tickets.',
+    tags: ['Product & UX/UI design', 'AI-first product'],
+    group: 'selected',
+    imageSrc: '/construction/roles.webp',
+    imageAlt: 'A simplified diagram of the five kinds of work on the construction platform, from product direction and research to UX design, requirements and pilot support.',
   },
   {
     slug: 'document-portal',
